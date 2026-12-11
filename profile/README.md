@@ -22,17 +22,13 @@
 # Syndrome Team
 
 **Syndrome Team** is an open organization focused on creating useful and free tools.  
-Currently, our key project is **CollectDB** — an app for collectors to store and organize their collections (e.g., energy drink cans).
+
 
 ## 🎯 Target Audience
 
 Anyone interested in collecting and organizing items — from casual hobbyists to serious collectors.
 
-## 🚀 CollectDB
 
-- Platform: Android  
-- Purpose: Helps collectors store and manage their collections easily.  
-- No ads, no paid features, no microtransactions — just free tools.
 
 ## ☕ Support Us
 
@@ -43,7 +39,7 @@ If you like our work, please consider supporting us with a coffee! Donations are
 <img width="260" height="258" alt="TON QR" src="ton.png" />
 
 ```
-UQAB409WHrMptN4XtTAAl5t-D-UKFVu-iu62MdbD7ZwLM3sQ
+...
 ```
 
 USDT (TRC-20)
@@ -51,7 +47,7 @@ USDT (TRC-20)
 <img width="254" height="254" alt="USDT QR" src="usdt(trc20).png" />
 
 ```
-TXHNMa3e9Vd9UQ5PbEQFWqJPDS4rP9Qft3
+...
 ```
 
 🤝 Contributing
