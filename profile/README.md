@@ -23,13 +23,6 @@
 
 **Syndrome Team** is an open organization focused on creating useful and free tools.  
 
-
-## 🎯 Target Audience
-
-Anyone interested in collecting and organizing items — from casual hobbyists to serious collectors.
-
-
-
 ## ☕ Support Us
 
 If you like our work, please consider supporting us with a coffee! Donations are optional.
